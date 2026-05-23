@@ -1,0 +1,33 @@
+{
+  "model": "LightGBM_Optuna_GPU",
+  "roc_auc_test": 0.8516524203949725,
+  "pr_auc_test": 0.8758257645059155,
+  "roc_auc_ensemble": 0.852700906759255,
+  "cv_mean": 0.8584298595615619,
+  "optimal_threshold": 0.4550000000000003,
+  "gpu_used": true,
+  "feature_names": [
+    "hour_i",
+    "hour_j",
+    "dow_i",
+    "month_i",
+    "days_to_close_i",
+    "days_to_close_j",
+    "dtc_diff",
+    "kat_enc"
+  ],
+  "best_params": {
+    "n_estimators": 683,
+    "num_leaves": 152,
+    "max_depth": 10,
+    "learning_rate": 0.02347574660812985,
+    "subsample": 0.7497501319650284,
+    "colsample_bytree": 0.7923384800708569,
+    "min_child_samples": 8,
+    "reg_alpha": 0.02216414179003177,
+    "reg_lambda": 0.34191517749443706,
+    "min_split_gain": 0.0006782778266528291,
+    "bagging_freq": 3
+  },
+  "saved_at": "2026-05-18T14:55:35.626085"
+}
